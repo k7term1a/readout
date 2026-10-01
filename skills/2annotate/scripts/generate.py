@@ -598,6 +598,26 @@ def build_fishbone(fb: dict) -> str:
 
 # ── Main HTML builder ──────────────────────────────────────────────────────────
 
+# ── Math (KaTeX) ───────────────────────────────────────────────────────────────
+# Formulas in paper.json are LaTeX between $...$ (inline) or $$...$$ (display). Rendered client-side;
+# without internet the LaTeX source stays visible, which is still readable.
+
+KATEX_CDN = "https://cdn.jsdelivr.net/npm/katex@0.16.11"
+
+MATH_JS = """
+(function () {
+  if (!window.renderMathInElement) return;  // offline: leave the LaTeX source as text
+  renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '$', right: '$', display: false}
+    ],
+    ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code', 'option', 'svg'],
+    throwOnError: false
+  });
+})();
+"""
+
 # ── Lightbox (click a figure to enlarge) ───────────────────────────────────────
 # Inlined in the page rather than style.css, so it works even with an older style.css next to the HTML.
 
@@ -820,6 +840,7 @@ def build_html(data: dict, base_dir: Path) -> str:
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="{KATEX_CDN}/dist/katex.min.css">
 </head>
 <body>
 
@@ -855,6 +876,9 @@ def build_html(data: dict, base_dir: Path) -> str:
   <div id="lightbox-cap" class="lightbox-cap"></div>
 </div>
 <style>{LIGHTBOX_CSS}</style>
+<script src="{KATEX_CDN}/dist/katex.min.js"></script>
+<script src="{KATEX_CDN}/dist/contrib/auto-render.min.js"></script>
+<script>{MATH_JS}</script>
 <script>{SCROLL_JS}</script>
 <script>{EVO_HOVER_JS}</script>
 <script>{LIGHTBOX_JS}</script>
