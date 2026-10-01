@@ -887,6 +887,24 @@ def build_html(data: dict, base_dir: Path) -> str:
 
 # ── Entry point ────────────────────────────────────────────────────────────────
 
+def display_math_in_highlights(data) -> list:
+    """Highlights are inline; $$...$$ inside one renders as a centred block that breaks the line."""
+    found = []
+
+    def walk(x, path):
+        if isinstance(x, dict):
+            if "type" in x and isinstance(x.get("text"), str) and "$$" in x["text"]:
+                found.append("/".join(map(str, path)))
+            for k, v in x.items():
+                walk(v, path + [k])
+        elif isinstance(x, list):
+            for i, v in enumerate(x):
+                walk(v, path + [i])
+
+    walk(data, [])
+    return found
+
+
 def main():
     parser = argparse.ArgumentParser(description="AI 論文導讀器 — JSON → HTML")
     parser.add_argument("json_file")
@@ -899,6 +917,8 @@ def main():
 
     with open(json_path, encoding="utf-8") as f:
         data = json.load(f)
+    for where in display_math_in_highlights(data):
+        print(f"⚠  display math ($$...$$) inside a highlight at {where} — use inline $...$", file=sys.stderr)
 
     base_dir = json_path.parent
     out_path = Path(args.out).resolve() if args.out else json_path.with_suffix(".html")
