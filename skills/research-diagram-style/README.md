@@ -22,7 +22,7 @@
 
 | 沒有 skill | 使用 skill |
 |---|---|
-| ![backbone 圖：沒有 skill](../../docs/images/diagram-model-without.png) | ![backbone 圖：使用 skill](../../docs/images/diagram-model-with.png) |
+| <img src="../../docs/images/diagram-model-without.png" alt="backbone 圖：沒有 skill" width="450"> | <img src="../../docs/images/diagram-model-with.png" alt="backbone 圖：使用 skill" width="302"> |
 
 兩邊結構都正確。沒有 skill 時由上到下，Encoder 另外展開在右側；使用 skill 時由下到上（輸入在最下、輸出在最上），重複的區塊用灰框加「×12」包在主幹裡，輸入輸出不畫成方塊，同一種運算固定同一個顏色（三個 LayerNorm 同色、Linear 與 MLP 同色）。
 
