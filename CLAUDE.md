@@ -10,6 +10,14 @@
 - `skills/2slide`：只做簡報；把內容寫成 deck.json，再由 `scripts/build_deck.py`（python-pptx）渲染成 .pptx。
 - `skills/both`：分派用，兩者都要時先跑 2annotate、再從 paper.json 跑 2slide。
 
+另有一個不在這條流程裡的 skill：`skills/research-diagram-style`，畫計畫書與報告用的流程圖、系統架構圖、模型 backbone 圖
+（matplotlib 腳本 → PNG＋SVG）。它需要 matplotlib，但不列入 `pyproject.toml` 的相依套件，也沒有 pytest 測試；
+改動後請執行 `examples/` 的三支腳本並實際看過輸出。規格與範例一律用假資料，不放使用者計畫書的名稱與內容。
+
+每個 skill 資料夾有兩份說明：`SKILL.md` 給 Claude，`README.md` 給人看（產出的截圖、比較圖放這裡，圖檔在 `docs/images/`）。
+根目錄的 README 只留總覽、安裝與用法，連到各 skill 的 README；`package_skills.py` 打包時會略過 `README.md`。
+2annotate 的截圖來自 `examples/annotate-demo`（虛構論文）。
+
 簡報是**初稿**，使用者會自己在 PowerPoint 裡再修改，所以**可編輯性比精緻度重要**：
 文字放在文字方塊、架構圖用原生圖形繪製並組成群組、命名，不要把內容壓成圖片。
 

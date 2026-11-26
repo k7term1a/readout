@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: model-vit-classifier
+expected_outcome: |
+  一張可放進 Word 的模型架構圖（PNG）加上可再修改的原始檔。輸入在底部、輸出在頂部，層以顏色區分運算種類，Transformer Encoder 的重複以外框與 ×12 表示，兩條殘差連接畫出來，維度數字標在圖上，並附一行圖說。

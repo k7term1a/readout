@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.543307pt" height="195.590551pt" viewBox="0 0 453.543307 195.590551" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-26T16:13:46.557355</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 195.590551 
+L 453.543307 195.590551 
+L 453.543307 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 6.519685 7.086614 
+L 447.023622 7.086614 
+Q 449.291339 7.086614 449.291339 9.354331 
+L 449.291339 67.181102 
+Q 449.291339 69.448819 447.023622 69.448819 
+L 6.519685 69.448819 
+Q 4.251969 69.448819 4.251969 67.181102 
+L 4.251969 9.354331 
+Q 4.251969 7.086614 6.519685 7.086614 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #fff2cc; stroke-dasharray: 4,2.5; stroke-dashoffset: 0; stroke: #a6a6a6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: start; fill: #111111" x="10.488189" y="18.781765" transform="rotate(-0 10.488189 18.781765)">研究世代篩選</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 12.755906 24.094488 
+L 97.795276 24.094488 
+L 97.795276 60.944882 
+L 12.755906 60.944882 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #ffffff; stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="55.275591" y="36.117185" transform="rotate(-0 55.275591 36.117185)">醫院電子病歷</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="55.275591" y="45.717185" transform="rotate(-0 55.275591 45.717185)">2003–2021</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="55.275591" y="55.317185" transform="rotate(-0 55.275591 55.317185)">約 120,000 人</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 111.968504 24.094488 
+L 205.511811 24.094488 
+L 205.511811 60.944882 
+L 111.968504 60.944882 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #ffffff; stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="158.740157" y="36.117185" transform="rotate(-0 158.740157 36.117185)">篩選第二型糖尿病</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="158.740157" y="45.717185" transform="rotate(-0 158.740157 45.717185)">ICD-10 E11</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="158.740157" y="55.317185" transform="rotate(-0 158.740157 55.317185)">58,400 人</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 219.685039 24.094488 
+L 338.740157 24.094488 
+L 338.740157 60.944882 
+L 219.685039 60.944882 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #ffffff; stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="279.212598" y="36.117185" transform="rotate(-0 279.212598 36.117185)">排除 index date 前</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="279.212598" y="45.717185" transform="rotate(-0 279.212598 45.717185)">已 ESKD 或 eGFR &lt; 15</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="279.212598" y="55.317185" transform="rotate(-0 279.212598 55.317185)">剩 51,200 人</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 352.913386 24.094488 
+L 440.787402 24.094488 
+L 440.787402 60.944882 
+L 352.913386 60.944882 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #ffffff; stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="396.850394" y="40.917185" transform="rotate(-0 396.850394 40.917185)">排除追蹤不足 90 天</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="396.850394" y="50.517185" transform="rotate(-0 396.850394 50.517185)">剩 43,270 人</text>
+   </g>
+   <g id="line2d_1">
+    <path d="M 97.795276 42.519685 
+L 108.408189 42.519685 
+" clip-path="url(#pbf2bbf4812)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 111.968504 42.519685 
+L 107.51811 44.177953 
+L 107.51811 40.861417 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #111111; stroke: #111111; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 205.511811 42.519685 
+L 216.124724 42.519685 
+" clip-path="url(#pbf2bbf4812)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 219.685039 42.519685 
+L 215.234646 44.177953 
+L 215.234646 40.861417 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #111111; stroke: #111111; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 338.740157 42.519685 
+L 349.353071 42.519685 
+" clip-path="url(#pbf2bbf4812)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 352.913386 42.519685 
+L 348.462992 44.177953 
+L 348.462992 40.861417 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #111111; stroke: #111111; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 6.519685 83.622047 
+L 152.220472 83.622047 
+Q 154.488189 83.622047 154.488189 85.889764 
+L 154.488189 172.062992 
+Q 154.488189 174.330709 152.220472 174.330709 
+L 6.519685 174.330709 
+Q 4.251969 174.330709 4.251969 172.062992 
+L 4.251969 85.889764 
+Q 4.251969 83.622047 6.519685 83.622047 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #e2efda; stroke-dasharray: 4,2.5; stroke-dashoffset: 0; stroke: #a6a6a6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: start; fill: #111111" x="10.488189" y="95.317198" transform="rotate(-0 10.488189 95.317198)">離線建置（事先完成）</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 12.755906 119.055118 
+L 66.614173 119.055118 
+L 66.614173 147.401575 
+L 12.755906 147.401575 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #ffffff; stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="39.685039" y="131.625846" transform="rotate(-0 39.685039 131.625846)">電子病歷</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="39.685039" y="141.225846" transform="rotate(-0 39.685039 141.225846)">2003–2015</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 80.787402 119.055118 
+L 145.984252 119.055118 
+L 145.984252 147.401575 
+L 80.787402 147.401575 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #ffffff; stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="113.385827" y="131.625846" transform="rotate(-0 113.385827 131.625846)">MICE 插補模型</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="113.385827" y="141.225846" transform="rotate(-0 113.385827 141.225846)">訓練完成後固定</text>
+   </g>
+   <g id="line2d_4">
+    <path d="M 66.614173 133.228346 
+L 77.227087 133.228346 
+" clip-path="url(#pbf2bbf4812)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 80.787402 133.228346 
+L 76.337008 134.886614 
+L 76.337008 131.570079 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #111111; stroke: #111111; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 165.259843 83.622047 
+L 447.023622 83.622047 
+Q 449.291339 83.622047 449.291339 85.889764 
+L 449.291339 172.062992 
+Q 449.291339 174.330709 447.023622 174.330709 
+L 165.259843 174.330709 
+Q 162.992126 174.330709 162.992126 172.062992 
+L 162.992126 85.889764 
+Q 162.992126 83.622047 165.259843 83.622047 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #fff2cc; stroke-dasharray: 4,2.5; stroke-dashoffset: 0; stroke: #a6a6a6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: end; fill: #111111" x="443.055118" y="95.317198" transform="rotate(-0 443.055118 95.317198)">插補與資料切分</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 171.496063 114.80315 
+L 236.692913 114.80315 
+L 236.692913 151.653543 
+L 171.496063 151.653543 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #ffffff; stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="204.094488" y="126.825846" transform="rotate(-0 204.094488 126.825846)">檢驗值缺漏插補</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="204.094488" y="136.425846" transform="rotate(-0 204.094488 136.425846)">套用 MICE 模型</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="204.094488" y="146.025846" transform="rotate(-0 204.094488 146.025846)">（不重新訓練）</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 248.031496 114.80315 
+L 318.897638 114.80315 
+L 318.897638 151.653543 
+L 248.031496 151.653543 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #ffffff; stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="283.464567" y="126.825846" transform="rotate(-0 283.464567 126.825846)">landmark 切分</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="283.464567" y="136.425846" transform="rotate(-0 283.464567 136.425846)">觀察窗 3 年</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="283.464567" y="146.023971" transform="rotate(-0 283.464567 146.023971)">gap 90 天</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 330.23622 120.472441 
+L 378.425197 120.472441 
+L 378.425197 145.984252 
+L 330.23622 145.984252 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #ffffff; stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="354.330709" y="131.625846" transform="rotate(-0 354.330709 131.625846)">資料切分</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="354.330709" y="141.225846" transform="rotate(-0 354.330709 141.225846)">70 / 15 / 15</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 389.76378 100.629921 
+L 440.787402 100.629921 
+L 440.787402 117.637795 
+L 389.76378 117.637795 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #ffffff; stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="415.275591" y="112.331358" transform="rotate(-0 415.275591 112.331358)">訓練集 70%</text>
+   </g>
+   <g id="patch_19">
+    <path d="M 389.76378 124.724409 
+L 440.787402 124.724409 
+L 440.787402 141.732283 
+L 389.76378 141.732283 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #ffffff; stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="415.275591" y="136.425846" transform="rotate(-0 415.275591 136.425846)">驗證集 15%</text>
+   </g>
+   <g id="patch_20">
+    <path d="M 389.76378 148.818898 
+L 440.787402 148.818898 
+L 440.787402 165.826772 
+L 389.76378 165.826772 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #ffffff; stroke: #111111; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: middle; fill: #111111" x="415.275591" y="160.520335" transform="rotate(-0 415.275591 160.520335)">測試集 15%</text>
+   </g>
+   <g id="line2d_5">
+    <path d="M 236.692913 133.228346 
+L 244.471181 133.228346 
+" clip-path="url(#pbf2bbf4812)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 248.031496 133.228346 
+L 243.581102 134.886614 
+L 243.581102 131.570079 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #111111; stroke: #111111; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 318.897638 133.228346 
+L 326.675906 133.228346 
+" clip-path="url(#pbf2bbf4812)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 330.23622 133.228346 
+L 325.785827 134.886614 
+L 325.785827 131.570079 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #111111; stroke: #111111; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 378.425197 133.228346 
+L 384.094488 133.228346 
+L 384.094488 109.133858 
+L 386.203465 109.133858 
+" clip-path="url(#pbf2bbf4812)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 389.76378 109.133858 
+L 385.313386 110.792126 
+L 385.313386 107.475591 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #111111; stroke: #111111; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 378.425197 133.228346 
+L 384.094488 133.228346 
+L 384.094488 133.228346 
+L 386.203465 133.228346 
+" clip-path="url(#pbf2bbf4812)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 389.76378 133.228346 
+L 385.313386 134.886614 
+L 385.313386 131.570079 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #111111; stroke: #111111; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 378.425197 133.228346 
+L 384.094488 133.228346 
+L 384.094488 157.322835 
+L 386.203465 157.322835 
+" clip-path="url(#pbf2bbf4812)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 389.76378 157.322835 
+L 385.313386 158.981102 
+L 385.313386 155.664567 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #111111; stroke: #111111; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 396.850394 60.944882 
+L 396.850394 76.535433 
+L 204.094488 76.535433 
+L 204.094488 111.242835 
+" clip-path="url(#pbf2bbf4812)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 204.094488 114.80315 
+L 202.43622 110.352756 
+L 205.752756 110.352756 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #111111; stroke: #111111; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 145.984252 133.228346 
+L 167.935748 133.228346 
+" clip-path="url(#pbf2bbf4812)" style="fill: none; stroke-dasharray: 3.6,2.25; stroke-dashoffset: 0; stroke: #c55a11; stroke-width: 0.9"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 171.496063 133.228346 
+L 167.045669 134.886614 
+L 167.045669 131.570079 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #c55a11; stroke: #c55a11; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 124.147146 184.251969 
+L 141.846673 184.251969 
+" clip-path="url(#pbf2bbf4812)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 145.406988 184.251969 
+L 140.956594 185.910236 
+L 140.956594 182.593701 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #111111; stroke: #111111; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7.5px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: start; fill: #111111" x="149.658957" y="186.317398" transform="rotate(-0 149.658957 186.317398)">資料 / 流程</text>
+   </g>
+   <g id="line2d_13">
+    <path d="M 228.88435 184.251969 
+L 246.583878 184.251969 
+" clip-path="url(#pbf2bbf4812)" style="fill: none; stroke-dasharray: 3.6,2.25; stroke-dashoffset: 0; stroke: #c55a11; stroke-width: 0.9"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 250.144193 184.251969 
+L 245.693799 185.910236 
+L 245.693799 182.593701 
+z
+" clip-path="url(#pbf2bbf4812)" style="fill: #c55a11; stroke: #c55a11; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 7.5px; font-family: 'Microsoft JhengHei', 'DejaVu Sans'; text-anchor: start; fill: #111111" x="254.396161" y="186.317398" transform="rotate(-0 254.396161 186.317398)">離線產物供清洗時使用</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbf2bbf4812">
+   <rect x="0" y="0" width="453.543307" height="195.590551"/>
+  </clipPath>
+ </defs>
+</svg>

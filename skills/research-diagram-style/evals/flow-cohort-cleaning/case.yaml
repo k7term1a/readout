@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: flow-cohort-cleaning
+expected_outcome: |
+  一張可放進 Word 的資料清洗流程圖（PNG）加上可再修改的原始檔。主流程由左到右，方塊內有各步驟人數，離線訓練的插補模型以不同線型接進主流程並有圖例說明，文字沒有溢出，並附一行圖說。

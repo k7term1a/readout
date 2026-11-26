@@ -5,7 +5,8 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SKIP = {"__pycache__", ".DS_Store"}
+# README.md in a skill folder is for people browsing the repo; Claude reads SKILL.md, so it stays out of the .skill.
+SKIP = {"__pycache__", ".DS_Store", "README.md"}
 
 
 def package(skill_dir: Path, out_dir: Path) -> Path:

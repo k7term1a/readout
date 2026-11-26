@@ -1,0 +1,16 @@
+{
+  "id": "table_1",
+  "caption_en": "Top-1 accuracy (%) with different fractions of labels. All numbers are made up for this demo.",
+  "caption_zh": "不同標籤比例下的 top-1 準確率（%）。數字皆為示範用的假資料。",
+  "headers": ["Method", "10% labels", "50% labels", "100% labels"],
+  "rows": [
+    ["ViT-S (baseline)", "61.2", "74.5", "79.8"],
+    ["+ Mixup", "64.0", "75.6", "80.2"],
+    ["+ CutMix", "65.7", "76.1", "80.5"],
+    ["+ PatchMix", "68.9", "77.4", "80.9"]
+  ],
+  "annotation": {
+    "argument": "PatchMix 在三種標籤比例下都最高，資料越少差距越大。",
+    "reading_tip": "由左到右看同一列，可以看出各方法對資料量的依賴；由上到下看同一欄，比較各種資料增強的增幅。"
+  }
+}

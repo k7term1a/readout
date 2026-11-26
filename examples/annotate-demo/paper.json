@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "title": "PatchMix: Mixing Patches Across Images for Data-Efficient Vision Transformers",
+    "authors": ["A. Example", "B. Sample", "C. Placeholder"],
+    "venue": "示範用的虛構論文",
+    "year": 2026,
+    "abstract_zh": "這是一篇為了示範 2annotate 版面而編寫的虛構論文，內容與數字都不是真實研究。它假想一種在 patch 層級混合兩張影像的資料增強方法 PatchMix，讓 Vision Transformer 在少量標註資料下也能訓練。"
+  },
+  "sections": [
+    {
+      "id": "sec1",
+      "title_en": "1. Introduction",
+      "title_zh": "1. 緒論",
+      "blocks": [
+        {
+          "block_type": "paragraph",
+          "en": [
+            {"text": "Vision Transformers", "type": "concept"},
+            " reach strong accuracy when trained on hundreds of millions of images, but ",
+            {"text": "they overfit quickly when only a few thousand labelled images are available", "type": "problem"},
+            ", because the model has no built-in preference for local structure."
+          ],
+          "zh": [
+            {"text": "Vision Transformer", "type": "concept"},
+            " 在上億張影像上訓練時準確率很高，但",
+            {"text": "只有幾千張標註影像時很快就過擬合", "type": "problem"},
+            "，因為模型本身沒有偏好局部結構的設計。"
+          ],
+          "annotation": {
+            "role": "問題定義",
+            "logic": "先講 ViT 的強項，再指出它的前提：資料要夠多。資料少的時候，就像一個沒學過筆畫的人直接背整張字帖，背得起來但換一張就不認得。",
+            "note": "「沒有局部結構的偏好」指的是歸納偏置（inductive bias）。CNN 的卷積天生只看鄰近像素，ViT 的注意力一開始對遠近一視同仁，所以需要更多資料才學得到「鄰近的 patch 比較相關」。"
+          }
+        },
+        {
+          "block_type": "paragraph",
+          "en": [
+            "We propose ",
+            {"text": "PatchMix", "type": "solution"},
+            ", which ",
+            {"text": "replaces a random subset of patches in one image with patches from another image and mixes the labels in the same proportion", "type": "method"},
+            ". The model must then decide, patch by patch, which image each token came from."
+          ],
+          "zh": [
+            "我們提出 ",
+            {"text": "PatchMix", "type": "solution"},
+            "：",
+            {"text": "把一張影像中隨機一部分的 patch 換成另一張影像的 patch，標籤也依同樣比例混合", "type": "method"},
+            "。模型因此必須逐個 patch 判斷每個 token 來自哪一張影像。"
+          ],
+          "annotation": {
+            "role": "方法提出",
+            "logic": "解法只有一句話：在 patch 的層級做混合。和上一段的問題對應起來看，混合後的影像逼模型去比較相鄰 patch 是否屬於同一張圖，等於用資料增強把「局部結構」教給模型。",
+            "note": "這個想法延續 Mixup（整張影像線性混合）與 CutMix（貼上一塊矩形區域）。差別在混合的單位：PatchMix 的單位剛好是 ViT 的輸入 token，所以標籤比例可以精確到 patch 數。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "title_en": "2. Experiments",
+      "title_zh": "2. 實驗",
+      "blocks": [
+        {"block_type": "table_load", "table_id": "table_1"},
+        {
+          "block_type": "paragraph",
+          "en": [
+            "With 10% of the labels, ",
+            {"text": "PatchMix improves top-1 accuracy from 61.2% to 68.9%", "type": "result"},
+            ", a larger gain than either Mixup or CutMix. The gap narrows as more labels become available."
+          ],
+          "zh": [
+            "只用 10% 標籤時，",
+            {"text": "PatchMix 把 top-1 準確率從 61.2% 提高到 68.9%", "type": "result"},
+            "，增幅大於 Mixup 與 CutMix。標籤越多，差距越小。"
+          ],
+          "annotation": {
+            "role": "結果分析",
+            "logic": "這段讀表格的第一欄：資料最少的情境增幅最大（+7.7），到全部標籤時只剩 +1.1。這和緒論的說法一致，方法補的是資料不足時缺少的局部結構。",
+            "note": "top-1 準確率是模型最有把握的那一個答案正確的比例。比較資料增強方法時，要看的是相對基準線的增幅，而不是絕對數字。"
+          }
+        },
+        {
+          "block_type": "table_ref",
+          "table_id": "table_1",
+          "cells": [{"row": 0, "col": 1, "label": "基準線"}, {"row": 3, "col": 1, "label": "PatchMix"}],
+          "note": "10% 標籤這一欄：61.2 → 68.9"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "problem_gap": "ViT 在標註資料少時容易過擬合，既有的混合式資料增強不是以 patch 為單位。",
+    "contributions": [
+      "提出以 patch 為單位的影像混合 PatchMix",
+      "標籤比例依實際被替換的 patch 數計算",
+      "在低資料情境下增幅最大"
+    ],
+    "one_line": "把兩張影像的 patch 混在一起訓練，讓 ViT 在資料少時也學得到局部結構。",
+    "experiment_conclusion": "10% 標籤時 top-1 由 61.2% 提高到 68.9%；標籤越多，增幅越小。",
+    "applications": ["標註成本高的醫學影像", "小型資料集上的 ViT 微調"],
+    "evolutionary_path": {
+      "nodes": [
+        {"id": "mixup", "label": "Mixup", "year": 2018, "note": "整張影像線性混合"},
+        {"id": "cutmix", "label": "CutMix", "year": 2019, "note": "貼上矩形區域"},
+        {"id": "vit", "label": "ViT", "year": 2021, "note": "影像切成 patch 當 token"},
+        {"id": "patchmix", "label": "PatchMix", "year": 2026, "note": "以 patch 為單位混合（虛構）", "is_this_paper": true}
+      ],
+      "edges": [
+        {"from": "mixup", "to": "cutmix", "label": "由全域到區域"},
+        {"from": "cutmix", "to": "patchmix", "label": "區域改為 patch"},
+        {"from": "vit", "to": "patchmix", "label": "混合單位對齊 token"}
+      ]
+    }
+  }
+}

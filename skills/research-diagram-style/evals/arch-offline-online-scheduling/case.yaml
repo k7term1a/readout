@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: arch-offline-online-scheduling
+expected_outcome: |
+  一張可放進 Word 的系統架構圖（PNG）加上可再修改的原始檔。上下分成離線與線上兩層並各有標題，離線三塊各自成組，離線產物以虛線接到線上對應的工具並有圖例或說明，有使用者圖示，文字沒有溢出，並附一行圖說。
