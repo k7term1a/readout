@@ -10,7 +10,9 @@
 
 請求：資料清洗流程，七個步驟，其中插補模型是事先離線訓練好的。
 
-![流程圖：沒有 skill（左）與使用 skill（右）](../../docs/images/diagram-compare-flow.png)
+| 沒有 skill | 使用 skill |
+|---|---|
+| ![流程圖：沒有 skill](../../docs/images/diagram-flow-without.png) | ![流程圖：使用 skill](../../docs/images/diagram-flow-with.png) |
 
 沒有 skill 時畫成由上到下的直排，顏色塗在方塊上；使用 skill 時是由左到右、白底黑框，顏色只留給背後的分組，離線訓練的模型用橘色虛線接進來。
 
@@ -18,7 +20,9 @@
 
 請求：ViT 影像分類器，patch 切分與投影、Transformer Encoder ×12、分類頭。
 
-![backbone 圖：沒有 skill（左）與使用 skill（右）](../../docs/images/diagram-compare-model.png)
+| 沒有 skill | 使用 skill |
+|---|---|
+| ![backbone 圖：沒有 skill](../../docs/images/diagram-model-without.png) | ![backbone 圖：使用 skill](../../docs/images/diagram-model-with.png) |
 
 兩邊結構都正確。沒有 skill 時由上到下，Encoder 另外展開在右側；使用 skill 時由下到上（輸入在最下、輸出在最上），重複的區塊用灰框加「×12」包在主幹裡，輸入輸出不畫成方塊，同一種運算固定同一個顏色（三個 LayerNorm 同色、Linear 與 MLP 同色）。
 
@@ -26,7 +30,9 @@
 
 請求：離線三個模組各自產出一個模型或索引，線上由 LLM 代理人呼叫三個工具。
 
-![系統架構圖：沒有 skill（左）與使用 skill（右）](../../docs/images/diagram-compare-arch.png)
+| 沒有 skill | 使用 skill |
+|---|---|
+| ![系統架構圖：沒有 skill](../../docs/images/diagram-arch-without.png) | ![系統架構圖：使用 skill](../../docs/images/diagram-arch-with.png) |
 
 使用 skill 時固定是上下兩層 Offline／Online，離線每個模組一個色塊欄，使用者是人形圖示，離線產物以橘色虛線垂直接到線上對應的工具。
 
